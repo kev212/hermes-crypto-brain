@@ -1,0 +1,17 @@
+version: "3.9"
+
+services:
+  brain:
+    build: .
+    container_name: hermes-crypto-brain
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./data:/app/data
+      - ./config.toml:/app/config.toml:ro
+    networks:
+      - brain-net
+
+networks:
+  brain-net:
+    driver: bridge

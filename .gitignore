@@ -1,0 +1,25 @@
+# env / secrets
+.env
+config.toml
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# data
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+# editors
+.vscode/
+.idea/
+.DS_Store
